@@ -1,0 +1,13 @@
+
+<h2>Search</h2>
+<input (input)="onSearch($any($event.target).value)" />
+
+<button (click)="toggle()">Toggle Details</button>
+
+<hr />
+
+<h3>Normal Getter</h3>
+<p>Items: {{ filteredNormal.length }}</p>
+
+<h3>Signals</h3>
+<p>Items: {{ filteredSignal().length }}</p>
